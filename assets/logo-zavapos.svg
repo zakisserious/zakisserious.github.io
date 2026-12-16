@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 190" width="540" height="190" role="img" aria-label="zavapos">
+  <title>zavapos</title>
+  
+  <g transform="translate(38,40)" fill="#14110D">
+    <g transform="scale(0.1585) translate(-5,-62)">
+      <path fill-rule="evenodd" d="M155 62 H585 A100 100 0 0 1 685 162 V595 A100 100 0 0 1 585 695 H155 A100 100 0 0 1 55 595 V162 A100 100 0 0 1 155 62 Z M166 125 H574 A48 48 0 0 1 622 173 V584 A48 48 0 0 1 574 632 H166 A48 48 0 0 1 118 584 V173 A48 48 0 0 1 166 125 Z"/>
+      <path d="M180 260 Q182 215 205 190 Q218 172 245 172 H440 L362 260 Z"/>
+      <path d="M465 172 H522 Q552 172 564 205 Q570 228 556 244 L257 578 H236 Q200 578 178 540 Q165 520 175 505 Z"/>
+      <path d="M370 487 H570 Q572 520 555 548 Q535 578 495 578 H295 Z"/>
+    </g>
+    <g fill="none" stroke="#14110D" stroke-width="13">
+      <g transform="translate(13,0)"><circle cx="128" cy="50" r="25.5"/><path d="M153.5 18 V82"/></g>
+      <g transform="translate(11,0)"><circle cx="250" cy="50" r="25.5"/><path d="M275.5 18 V82"/></g>
+      <g transform="translate(11,0)"><circle cx="318" cy="50" r="25.5"/><path d="M292.5 18 V107"/></g>
+      <g transform="translate(8,0)"><circle cx="386" cy="50" r="25.5"/></g>
+      <path d="M463 33 C458 27 450 24.5 442 24.5 C430 24.5 425.5 30 425.5 36.5 C425.5 46 437 48 445 51 C455 54.5 464.5 57 464.5 65 C464.5 71.5 458 75.5 447 75.5 C437 75.5 429 72.5 423.5 67" transform="translate(9,0)"/>
+    </g>
+    <polygon points="174,18 189,18 206,62 223,18 238,18 212.5,82 199.5,82"/>
+  </g>
+</svg>

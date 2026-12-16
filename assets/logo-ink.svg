@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="240" viewBox="0 0 560 240">
+<g transform="translate(20 20) scale(3.8461538461538463) translate(26 26)">
+<defs>
+<linearGradient id="bB" x1="0" y1="-13" x2="0" y2="13" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2c2b32"></stop><stop offset="1" stop-color="#131217"></stop></linearGradient>
+<linearGradient id="glB" x1="0" y1="-13" x2="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"></stop><stop offset="1" stop-color="#ffffff" stop-opacity="0"></stop></linearGradient>
+<filter id="shB" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="1.6" stdDeviation="2.6" flood-color="#000000" flood-opacity=".4"></feDropShadow></filter>
+<filter id="egB" x="-200%" y="-100%" width="500%" height="300%"><feGaussianBlur stdDeviation="1.1" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+<filter id="moB" x="-100%" y="-100%" width="300%" height="300%"><feDropShadow dx="0" dy=".5" stdDeviation=".9" flood-color="#000000" flood-opacity=".5"></feDropShadow></filter>
+<clipPath id="cB"><circle r="13"></circle></clipPath>
+</defs>
+<g filter="url(#shB)"><circle r="13" fill="url(#bB)"></circle></g>
+<circle r="13" fill="none" stroke="#ffffff" stroke-opacity=".2" stroke-width=".6"></circle>
+<rect x="-13" y="-13" width="26" height="13" fill="url(#glB)" clip-path="url(#cB)"></rect>
+<g fill="#f4f4f7" filter="url(#egB)"><rect x="-5" y="-4" width="2.8" height="7" rx="1.4"></rect><rect x="2.2" y="-4" width="2.8" height="7" rx="1.4"></rect></g>
+<circle cx="-15.5" cy="6.5" r="2.9" fill="#f4f4f7" stroke="#141318" stroke-opacity=".4" stroke-width=".35" filter="url(#moB)"></circle>
+<circle cx="16" cy="-7.5" r="2.9" fill="#f4f4f7" stroke="#141318" stroke-opacity=".4" stroke-width=".35" filter="url(#moB)"></circle>
+<circle cx="3" cy="17.5" r="2.6" fill="#f4f4f7" stroke="#141318" stroke-opacity=".4" stroke-width=".35" filter="url(#moB)"></circle>
+</g>
+<g transform="translate(240 52) scale(1.0) translate(20 20)">
+<defs><linearGradient id="wgrW" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3a3942"></stop><stop offset="1" stop-color="#141318"></stop></linearGradient><filter id="wmW"><feDropShadow dx="0" dy="1.2" stdDeviation="1.6" flood-color="#000000" flood-opacity=".35"></feDropShadow></filter></defs>
+<g fill="none" stroke="url(#wgrW)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 56 V108"></path>
+<path d="M62 108 V56 M62 84 C62 62 74 52 92 52 C110 52 122 62 122 84 V108"></path>
+<path d="M164 108 V10 M206 54 L168 88 M184 76 L210 108"></path>
+</g>
+<circle cx="20" cy="22" r="14" fill="#f4f4f7" stroke="#141318" stroke-opacity=".35" stroke-width="2" filter="url(#wmW)"></circle>
+</g></svg>

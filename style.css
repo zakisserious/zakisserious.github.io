@@ -634,6 +634,9 @@ strong {
   padding: 0 0 24px;
 }
 
+.proj-logo { margin: 0 0 14px; }
+.proj-logo img { display: block; height: 56px; width: auto; }
+
 .proj-desc {
   margin-bottom: 12px;
   font-size: 14px;
