@@ -351,6 +351,12 @@ strong {
   border-top-color: var(--blue);
 }
 
+.shot video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .shot img {
   width: 100%;
   filter: saturate(0.92) contrast(1.03);
@@ -367,6 +373,12 @@ strong {
   padding: 4px 8px;
   background: var(--pop);
   color: var(--ink);
+}
+
+/* the dock sits along the bottom of its picture, so its label goes on top */
+.shot--cap-top .shot-cap {
+  top: 14px;
+  bottom: auto;
 }
 
 /* two-ink duotone: greyscale plate multiplied into one ink, screened with the
